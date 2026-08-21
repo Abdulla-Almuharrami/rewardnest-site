@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RewardNest — Family Tasks & Rewards</title>
+<style>
+:root{
+  --bg:#08101f;--card:#111b31;--text:#f7f9ff;--muted:#aeb9d3;
+  --purple:#7367f0;--gold:#f4c75b;--line:#26324e;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  background:linear-gradient(180deg,#101a38 0%,#08101f 40%,#060b15 100%);
+  color:var(--text);line-height:1.65;
+}
+.wrap{max-width:900px;margin:auto;padding:28px 22px 60px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:38px}
+.brand{font-weight:800;font-size:22px}.brand span{color:var(--gold)}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+h1{font-size:clamp(40px,7vw,68px);line-height:1.05;margin:18px 0}
+h2{margin-top:34px}
+p,li{color:#d2d9ea}
+.hero{padding:48px 0 24px}
+.badge{display:inline-block;padding:7px 12px;border:1px solid #39476d;border-radius:999px;color:#dbe3ff;background:#111a31}
+.card{background:rgba(17,27,49,.88);border:1px solid var(--line);border-radius:20px;padding:24px;margin:18px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.button{display:inline-block;text-decoration:none;color:white;background:var(--purple);padding:12px 18px;border-radius:12px;font-weight:700;margin-right:10px}
+.button.secondary{background:#15213a;border:1px solid #344363}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:var(--muted);font-size:14px}
+code{background:#111b31;padding:2px 6px;border-radius:5px}
+@media(max-width:700px){.grid{grid-template-columns:1fr}nav{flex-direction:column;align-items:flex-start}nav a{margin:0 14px 0 0}}
+</style>
+</head>
+<body><main class="wrap"><nav>
+<div class="brand">Reward<span>Nest</span></div>
+<div><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></div>
+</nav>
+<section class="hero">
+<div class="badge">Family Tasks & Rewards</div>
+<h1>Positive routines.<br><span style="color:#9d8cff">Meaningful rewards.</span></h1>
+<p style="font-size:20px;max-width:680px">RewardNest helps families organize everyday tasks, approve progress, earn points, save rewards for later, and celebrate consistency together.</p>
+<p><a class="button" href="support.html">Get Support</a><a class="button secondary" href="privacy.html">Privacy Policy</a></p>
+</section>
+<section class="grid">
+<div class="card"><h2>✅ Simple tasks</h2><p>Create one-time or recurring routines and assign them to individual children or the whole family.</p></div>
+<div class="card"><h2>⭐ Parent-approved points</h2><p>Completed tasks require parent approval before points are added.</p></div>
+<div class="card"><h2>🎁 Rewards for later</h2><p>Kids can redeem rewards, keep them in inventory, and request approval when ready to use them.</p></div>
+</section>
+<footer>© 2026 RewardNest. All rights reserved.</footer>
+</main></body></html>
